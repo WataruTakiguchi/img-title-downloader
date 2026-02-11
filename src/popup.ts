@@ -9,6 +9,8 @@ type ImageCandidate = {
   page: string;
 };
 
+export {};
+
 const listEl = document.getElementById('list') as HTMLUListElement;
 const statusEl = document.getElementById('status') as HTMLDivElement;
 const downloadBtn = document.getElementById('download') as HTMLButtonElement;

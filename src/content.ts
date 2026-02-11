@@ -9,6 +9,8 @@ type ImageCandidate = {
   page: string;
 };
 
+export {};
+
 const MIN_EDGE = 80;
 
 function textFrom(el: Element | null): string {
